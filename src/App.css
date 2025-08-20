@@ -1,0 +1,35 @@
+.work-sample__container {
+    padding: 2rem 12rem;
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background: #FDC250;
+}
+
+::-webkit-scrollbar-track{
+    background: #000;
+    width: 25px;
+}
+
+.scroller {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    z-index: 10;
+}
+
+.scroller span {
+    cursor: pointer;
+    padding: 0.7rem 0.8rem;
+    background: #FDC250;
+    color: #000;
+    border-radius: 10rem;
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+    justify-content: center;
+}

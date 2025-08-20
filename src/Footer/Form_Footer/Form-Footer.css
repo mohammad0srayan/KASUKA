@@ -1,0 +1,39 @@
+.form-footer{
+    color: #fff;
+}
+
+.form-footer h2 {
+    font-size: 1.1rem;
+}
+
+.form-footer p {
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.77);
+}
+
+.form-btn-input__box-footer {
+    margin-top: 1.5rem;
+    width: 100%;
+    display: flex;
+}
+
+.form-btn-input__box-footer input {
+    padding: 0.6rem 1rem;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    width: 100%;
+    border: none;
+    color: #000;
+    font-size: 0.9rem;
+}
+
+.form-btn-input__box-footer button {
+    cursor: pointer;
+    width: 50%;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+    border: none;
+    color: #000;
+    background: #FDC250;
+}

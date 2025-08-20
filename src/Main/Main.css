@@ -1,0 +1,34 @@
+.main-section {
+    padding: 16rem 0;
+    height: max-content;
+    text-align: center;
+    background: url("/public/background-site.jpg") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-content {
+    color: #fff;
+}
+
+.main-content h1 {
+    font-size: 2.8rem;
+}
+
+.main-section h1 span {
+    color: #FDC250;
+}
+
+.main-content p {
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.box-container {
+    margin-top: 4rem;
+    display: flex;
+    gap: 1.5rem;
+}

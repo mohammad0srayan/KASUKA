@@ -1,0 +1,33 @@
+.box {
+    padding: 1.8rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    border: 2px solid rgba(255, 255, 255, 0.54);
+    border-radius: 5px;
+    height: max-content;
+    width: 100%;
+    color: #fff;
+    transition: all ease-in-out 0.2s;
+}
+
+.box:hover {
+    border: 2px solid #FDC250;
+}
+
+.icon {
+    font-size: 2rem;
+    color: #FDC250;
+}
+
+.name {
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: all ease-in-out 0.2s;
+}
+
+.name:hover {
+    color: #FDC250;
+}

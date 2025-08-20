@@ -1,0 +1,38 @@
+.title-footer h1 {
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-footer h1 img {
+    width: 3rem;
+    height: 3rem;
+    object-fit: cover;
+}
+
+.location-footer {
+    margin: 1rem 0;
+    color: #fff;
+}
+
+.location-footer li {
+    margin: 0.3rem 0;
+}
+
+.icon-footer {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.icon-footer a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.7rem;
+    background: #262626;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+}

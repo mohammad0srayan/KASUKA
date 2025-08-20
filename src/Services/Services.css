@@ -1,0 +1,58 @@
+.services {
+    margin-top: 10rem;
+}
+
+.services__container {
+    display: flex;
+    justify-content: center;
+    height: 28rem;
+    gap: 1.5rem;
+}
+
+.services-item {
+    width: 100%;
+}
+
+.icon-item {
+    display: flex;
+    align-items: center;
+}
+
+.content-services {
+    width: 100%;
+    display: flex;
+    gap: 4rem;
+    flex-direction: column;
+}
+
+.icon-item span {
+    font-size: 2rem;
+    color: #FDC250;
+}
+
+.services-item__content {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.content-item h1 {
+    font-size: 1.4rem;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+.content-item p {
+    color: rgba(0, 0, 0, 0.66);
+    font-size: 0.8rem;
+}
+
+.services-img {
+    width: 100%;
+    height: 100%;
+}
+
+.services-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

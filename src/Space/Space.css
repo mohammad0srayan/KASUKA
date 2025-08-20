@@ -1,0 +1,40 @@
+.space {
+    padding: 2.5rem 0;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+    background: url("/public/space.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+
+.space h1 {
+    font-weight: 400;
+}
+
+.space p {
+    margin-top: 1rem;
+    line-height: 1.5rem;
+}
+
+.space-btn {
+    margin-top: 1rem;
+}
+
+.space-btn button {
+    cursor: pointer;
+    padding: 0.8rem 1rem;
+    background: transparent;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    color: #fff;
+    transition: all ease-in-out 0.3s;
+}
+
+.space-btn button:hover {
+    background: #fff;
+    color: #000;
+}

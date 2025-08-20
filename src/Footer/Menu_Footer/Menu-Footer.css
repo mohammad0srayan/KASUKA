@@ -1,0 +1,29 @@
+.menu-footer {
+    display: flex;
+    gap: 2rem;
+}
+
+.menu-footer ul {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+}
+
+.menu-footer ul h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.menu-footer ul li {
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 0.8rem;
+    margin: 0.5rem 0;
+}
+
+.menu-footer ul li span {
+    display: flex;
+    align-items: center;
+    color: #FDC250;
+}

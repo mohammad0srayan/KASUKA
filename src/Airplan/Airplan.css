@@ -1,0 +1,35 @@
+.airplan {
+    margin-top: 7rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.airplan-img {
+    width: 100%;
+    height: 28rem;
+}
+
+.airplan-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.airplan-content {
+    padding: 1rem 0;
+    width: 100%;
+}
+
+.airplan-content p {
+    color: rgba(0, 0, 0, 0.69);
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.airplan-content__box {
+    margin-top: 4rem;
+    display: grid;
+    justify-items: center;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
